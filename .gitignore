@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+*.cache
+*.dll
+*.pdb
+*.exe
+
+# Build output
+[Bb]uild/
+[Oo]ut/
+[Pp]ublish/
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.docstates
+*.sln.DotSettings
+
+# Rider
+.idea/
+
+# Office temp files
+~$*.docx
+~$*.doc
+~$*.xlsx
+
+# Misc
+*.swp
+.DS_Store
+Thumbs.db
